@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "CKC",
+    "RCR"
+  ],
+  "key": {
+    "C": "minecraft:coal",
+    "R": "minecraft:wither_rose",
+    "K": "minecraft:skeleton_skull"
+  },
+  "result": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MDM",
+    "M M",
+    "M M"
+  ],
+  "key": {
+    "M": "minecraft:phantom_membrane",
+    "D": "minecraft:dragon_head"
+  },
+  "result": {
+    "id": "minecraft:elytra",
+    "count": 1
+  }
+}

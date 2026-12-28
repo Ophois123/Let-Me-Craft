@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EGE",
+    "GGG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "E": "minecraft:emerald"
+  },
+  "result": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+  }
+}
