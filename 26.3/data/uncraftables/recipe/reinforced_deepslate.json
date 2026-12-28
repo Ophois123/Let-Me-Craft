@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "DOD",
+    "IDI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:deepslate",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "minecraft:reinforced_deepslate",
+    "count": 1
+  }
+}

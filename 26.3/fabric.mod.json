@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "uncraftables",
+  "version": "1.0.4",
+  "name": "Let Me Craft",
+  "description": "Recipes for items you normally cannot craft",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/uncraftables/icon.png"
+}

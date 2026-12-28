@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PNP",
+    "NDN",
+    "PNP"
+  ],
+  "key": {
+    "P": "minecraft:prismarine_crystals",
+    "N": "minecraft:nautilus_shell",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "minecraft:heart_of_the_sea",
+    "count": 1
+  }
+}
