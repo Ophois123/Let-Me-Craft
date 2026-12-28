@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "YSY",
+    "SYS",
+    "YSY"
+  ],
+  "key": {
+    "Y": "minecraft:yellow_wool",
+    "S": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "minecraft:sponge",
+    "count": 2
+  }
+}
