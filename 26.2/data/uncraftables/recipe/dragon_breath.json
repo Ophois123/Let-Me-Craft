@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:popped_chorus_fruit",
+    "minecraft:blaze_powder"
+  ],
+  "result": {
+    "id": "minecraft:dragon_breath",
+    "count": 1
+  }
+}
