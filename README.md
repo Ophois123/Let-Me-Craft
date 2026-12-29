@@ -1,7 +1,7 @@
 # Let-Me-Craft
 Adds 29 new/alternate and QoL recipes for impossible to craft in vanilla Minecraft items.
 
-All crafts you can check in a **Gallery** or in-game **recipe book**
+All crafts you can check in a [**Gallery**](https://modrinth.com/mod/let-me-craft/gallery) or in-game **recipe book**
 
 Mod was created specially for my custom modpack (still under review)
 ### Links
